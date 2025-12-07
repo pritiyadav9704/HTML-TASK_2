@@ -1,0 +1,55 @@
+body {
+    font-family: Arial;
+    background: rgb(225, 225, 231);
+}
+
+.container {
+    width: 300px;
+    margin: 80px auto;
+    background: white;
+    padding: 30px;
+    border: 1px solid #151414;
+    border-radius: 10px;
+    text-align: left;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+input,
+select {
+    width: 100%;
+    margin-bottom: 10px;
+    border: 1px solid #0c0c0c;
+    border-radius: 3px;
+    padding: bottom 8px;
+    padding-top: 8px;
+}
+
+button {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    background:blue;
+    color: rgb(235, 229, 229);
+    cursor: pointer;
+    border: 0;
+}
+#abc {
+    background: rgb(33, 177, 33);
+}
+
+label {
+
+    font-weight: bold;
+}
+
+.link {
+    text-align: center;
+}
+
+a {
+    color: blue;
+}
